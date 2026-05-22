@@ -5,9 +5,11 @@
 # Ou se receber zero como valor do saque.
 saldo = 500
 
-while saldo > 0
-    saque = input("Quanto você deseja sacar? ")
+while saldo > 0:
+    saque = float(input("Quanto você deseja sacar? "))
     
+    if saque == 0:
+        break
     # Se o usuário digitar um valor maior que o saldo
     if saque > saldo:
         print("Saldo insuficiente!")
